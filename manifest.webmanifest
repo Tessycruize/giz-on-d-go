@@ -1,0 +1,28 @@
+{
+  "name": "GIZ ON D GO — Gizdodo & Peppered Gizzard",
+  "short_name": "GIZ ON D GO",
+  "description": "Hot peppered chicken gizzard in portions and signature GIZDODO in Lagos. Build your pack and order on WhatsApp.",
+  "lang": "en-NG",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#151210",
+  "background_color": "#151210",
+  "categories": ["food", "shopping"],
+  "icons": [
+    {
+      "src": "assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

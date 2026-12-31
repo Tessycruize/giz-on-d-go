@@ -3,29 +3,115 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>GIZ ON D GO | Gizdodo & Peppered Gizzard in Portions, Order on WhatsApp</title>
-  <meta name="description" content="GIZ ON D GO serves hot peppered gizzard in portions, from Mini packs to Party Trays. Try our #1 pick GIZDODO (gizzard + dodo), add jollof, eggs, zobo and more, then order in seconds on WhatsApp." />
+  <title>GIZ ON D GO | Gizdodo &amp; Peppered Gizzard in Portions, Order on WhatsApp</title>
+  <meta name="description" content="Hot peppered chicken gizzard in portions across Lagos. Order our #1 GIZDODO, Suya sticks, combos &amp; Party Trays in seconds on WhatsApp." />
+  <link rel="canonical" href="https://tessycruize.github.io/giz-on-d-go/" />
   <meta name="theme-color" content="#151210" />
+
+  <!-- Open Graph & WhatsApp Link Preview -->
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="GIZ ON D GO" />
+  <meta property="og:locale" content="en_NG" />
+  <meta property="og:url" content="https://tessycruize.github.io/giz-on-d-go/" />
   <meta property="og:title" content="GIZ ON D GO: Gizzard wey sabi move" />
-  <meta property="og:description" content="Peppered gizzard in portions. Our #1 pick: GIZDODO. Build your pack and order on WhatsApp." />
-  <meta property="og:image" content="assets/gizdodo.jpg" />
+  <meta property="og:description" content="Peppered gizzard in portions across Lagos. Our #1 pick: GIZDODO. Build your pack and order on WhatsApp." />
+  <meta property="og:image" content="https://tessycruize.github.io/giz-on-d-go/assets/gizdodo.jpg" />
+  <meta property="og:image:width" content="1100" />
+  <meta property="og:image:height" content="825" />
+  <meta property="og:image:alt" content="A bowl of GIZDODO: fried chicken gizzard and golden ripe plantain cubes in pepper sauce" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="GIZ ON D GO: Gizzard wey sabi move" />
+  <meta name="twitter:description" content="Peppered gizzard in portions across Lagos. Our #1 pick: GIZDODO. Build your pack and order on WhatsApp." />
+  <meta name="twitter:image" content="https://tessycruize.github.io/giz-on-d-go/assets/gizdodo.jpg" />
+
+  <!-- Icons & PWA -->
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23F2B33D'/%3E%3Cpath d='M44 22a14 14 0 1 0 2 12H33' fill='none' stroke='%23151210' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+
+  <!-- Fonts (async, variable weight ranges) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&display=swap" rel="stylesheet" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700..800&family=DM+Sans:opsz,wght@9..40,400..800&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700..800&family=DM+Sans:opsz,wght@9..40,400..800&display=swap" rel="stylesheet" /></noscript>
+
   <link rel="stylesheet" href="index.css" />
+  <script src="app.js" defer></script>
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Restaurant",
     "name": "GIZ ON D GO",
+    "url": "https://tessycruize.github.io/giz-on-d-go/",
+    "image": "https://tessycruize.github.io/giz-on-d-go/assets/gizdodo.jpg",
     "servesCuisine": ["Nigerian", "Street Food"],
     "priceRange": "₦₦",
-    "description": "Peppered gizzard in portions. Signature dish: GIZDODO, gizzard and fried plantain in pepper sauce.",
+    "description": "Hot peppered chicken gizzard in portions across Lagos. Signature dish: GIZDODO, gizzard and fried ripe plantain in scotch-bonnet pepper sauce.",
     "telephone": "+2349078155591",
-    "address": { "@type": "PostalAddress", "addressLocality": "Lagos", "addressCountry": "NG" },
-    "hasMenu": "#menu"
+    "areaServed": {
+      "@type": "City",
+      "name": "Lagos"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Lagos Mainland Pickup Hub (exact pickup street & Google Maps pin sent on WhatsApp confirmation)",
+      "addressLocality": "Lagos",
+      "addressCountry": "NG"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "11:00",
+        "closes": "21:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "14:00",
+        "closes": "20:00"
+      }
+    ],
+    "hasMenu": {
+      "@type": "Menu",
+      "name": "GIZ ON D GO Menu",
+      "url": "https://tessycruize.github.io/giz-on-d-go/#menu",
+      "hasMenuSection": [
+        {
+          "@type": "MenuSection",
+          "name": "Signature Gizzard Portions",
+          "hasMenuItem": [
+            {
+              "@type": "MenuItem",
+              "name": "GIZDODO (Regular)",
+              "description": "Tender fried chicken gizzard and ripe plantain cubes tossed in house scotch-bonnet pepper sauce with bell peppers.",
+              "offers": { "@type": "Offer", "priceCurrency": "NGN", "price": "4500" }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Peppered Giz (Regular)",
+              "description": "Just the gizzard, seasoned, boiled tender, fried and coated in hot scotch-bonnet pepper sauce with onions.",
+              "offers": { "@type": "Offer", "priceCurrency": "NGN", "price": "4000" }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Suya Giz Sticks (Regular)",
+              "description": "4 grilled chicken gizzard skewers coated in peanut yaji suya spice, served with onions, tomato and cabbage.",
+              "offers": { "@type": "Offer", "priceCurrency": "NGN", "price": "3800" }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Giz Jollof Combo (Regular)",
+              "description": "Smoky party jollof rice topped with GIZDODO and paired with a chilled 50cl zobo.",
+              "offers": { "@type": "Offer", "priceCurrency": "NGN", "price": "6500" }
+            }
+          ]
+        }
+      ]
+    }
   }
   </script>
 </head>
@@ -44,17 +130,27 @@
 
       <nav class="main-nav" aria-label="Main">
         <a href="#menu" id="nav-menu">Menu</a>
+        <a href="#portions" id="nav-portions">Portions</a>
         <a href="#build" id="nav-build">Build your pack</a>
+        <a href="#bulk" id="nav-bulk">Bulk orders</a>
         <a href="#how" id="nav-how">How it works</a>
         <a href="#faq" id="nav-faq">FAQ</a>
       </nav>
 
-      <button class="cart-btn" id="cart-open-btn" aria-label="Open your order" aria-controls="cart-drawer" aria-expanded="false">
+      <button type="button" class="cart-btn" id="cart-open-btn" aria-label="Your pack, 0 items" aria-controls="cart-drawer" aria-expanded="false">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1 12H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
         <span class="cart-label">Your pack</span>
-        <span class="cart-count" id="cart-count">0</span>
+        <span class="cart-count" id="cart-count" aria-hidden="true">0</span>
       </button>
     </div>
+
+    <nav class="mobile-jump" aria-label="Quick sections">
+      <a href="#menu">Menu</a>
+      <a href="#portions">Portions</a>
+      <a href="#build">Build</a>
+      <a href="#bulk">Bulk</a>
+      <a href="#faq">FAQ</a>
+    </nav>
   </header>
 
   <main id="top">
@@ -67,32 +163,42 @@
             <span class="line">Gizzard wey</span>
             <span class="line"><em>sabi move.</em></span>
           </h1>
-          <p class="lede">Hot, peppery gizzard packed how you like it, from a quick Mini to a full Party Tray. Start with our #1 pick, <strong class="accent-gold">GIZDODO</strong>: juicy giz and sweet dodo in a pepper sauce that hits just right.</p>
+          <p class="lede">Hot, tender peppered gizzard packed how you like it, from a quick Mini to a full Party Tray. Start with our #1 pick, <strong class="accent-gold">GIZDODO</strong>: generous giz and sweet dodo in proper pepper sauce — with <strong>₦0 hidden pack fee</strong>.</p>
           <div class="hero-ctas">
-            <button class="btn btn-primary" id="hero-order-gizdodo" data-pick="gizdodo">
+            <button type="button" class="btn btn-primary" id="hero-order-gizdodo" data-pick="gizdodo">
               Order GIZDODO
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </button>
             <a class="btn btn-ghost" href="#menu" id="hero-see-menu">See the menu</a>
           </div>
           <ul class="hero-facts">
-            <li><strong>From ₦2,000</strong><span>Mini packs</span></li>
-            <li><strong>~20 mins</strong><span>Fresh off the fire</span></li>
-            <li><strong>Delivery / Pickup</strong><span>+2349078155591</span></li>
+            <li><strong>From ₦2,000</strong><span>Mini · ₦0 pack fee</span></li>
+            <li><strong>~20 mins prep</strong><span>Cooked fresh to order</span></li>
+            <li>
+              <strong><span class="status-dot" id="kitchen-dot" aria-hidden="true"></span><span id="kitchen-status-title">Open · till 9pm</span></strong>
+              <a href="https://wa.me/2349078155591" id="hero-contact-link" data-wa-link>+2349078155591</a>
+            </li>
           </ul>
         </div>
 
         <div class="hero-visual">
-          <div class="hero-plate">
-            <img src="assets/gizdodo.jpg" alt="A bowl of GIZDODO: fried gizzard and golden plantain cubes in pepper sauce with bell peppers and onions" width="1152" height="864" fetchpriority="high" />
+          <div class="hero-plate-wrap">
+            <div class="hero-plate">
+              <picture style="display:contents">
+                <source type="image/webp" srcset="assets/gizdodo-480.webp 480w, assets/gizdodo-800.webp 800w" sizes="(max-width: 899px) 265px, 460px" />
+                <img src="assets/gizdodo.jpg" alt="A bowl of GIZDODO: fried gizzard and golden plantain cubes in pepper sauce with bell peppers and onions" width="1100" height="825" fetchpriority="high" />
+              </picture>
+            </div>
           </div>
-          <div class="hero-tag t1">
-            <span class="dot" aria-hidden="true">⭐</span>
-            <span><b>GIZDODO</b><small>Our #1 recommendation</small></span>
-          </div>
-          <div class="hero-tag t2">
-            <span class="dot" aria-hidden="true">🌶️</span>
-            <span><b>Pick your heat</b><small>Mild · Normal · Wahala</small></span>
+          <div class="hero-tags-row">
+            <div class="hero-tag t1">
+              <span class="dot" aria-hidden="true">⭐</span>
+              <span><b>GIZDODO</b><small>Our #1 recommendation</small></span>
+            </div>
+            <div class="hero-tag t2">
+              <span class="dot" aria-hidden="true">🌶️</span>
+              <span><b>Pick your heat</b><small>Mild · Normal · Wahala</small></span>
+            </div>
           </div>
         </div>
       </div>
@@ -101,8 +207,8 @@
     <!-- ================= MARQUEE ================= -->
     <div class="marquee" aria-hidden="true">
       <div class="marquee-track">
-        <span>GIZDODO</span><span>Peppered Giz</span><span>Suya Giz Sticks</span><span>Giz Jollof Combo</span><span>Extra dodo? No wahala</span><span>Party Trays</span>
-        <span>GIZDODO</span><span>Peppered Giz</span><span>Suya Giz Sticks</span><span>Giz Jollof Combo</span><span>Extra dodo? No wahala</span><span>Party Trays</span>
+        <span>GIZDODO</span><span>Peppered Giz</span><span>Suya Giz Sticks</span><span>Giz Jollof Combo</span><span>₦0 Hidden Pack Fee</span><span>Squad Bundles</span><span>Party Trays</span>
+        <span>GIZDODO</span><span>Peppered Giz</span><span>Suya Giz Sticks</span><span>Giz Jollof Combo</span><span>₦0 Hidden Pack Fee</span><span>Squad Bundles</span><span>Party Trays</span>
       </div>
     </div>
 
@@ -111,21 +217,24 @@
       <div class="container">
         <article class="spotlight reveal">
           <div class="spotlight-media">
-            <img src="assets/gizdodo.jpg" alt="Close-up of GIZDODO with plantain, gizzard and peppers" loading="lazy" width="1152" height="864" />
+            <picture style="display:contents">
+              <source type="image/webp" srcset="assets/gizdodo-480.webp 480w, assets/gizdodo-800.webp 800w" sizes="(max-width: 899px) 92vw, 520px" />
+              <img src="assets/gizdodo.jpg" alt="Close-up of GIZDODO with fried ripe plantain, gizzard and bell peppers" loading="lazy" decoding="async" width="1100" height="825" />
+            </picture>
           </div>
           <div class="spotlight-copy">
             <span class="ribbon">⭐ Most ordered</span>
-            <h2 id="spot-title">GIZDODO: <span class="accent-gold">the one we always recommend.</span></h2>
-            <p class="lede">Gizdodo is a Nigerian party favourite. We make it fresh for every order and you can have it any day, no party needed.</p>
+            <h2 id="spot-title">GIZDODO: <span class="accent-gold">real giz in every scoop.</span></h2>
+            <p class="lede">Tender chicken gizzard and sweet caramelised ripe plantain tossed in house scotch-bonnet sauce — generous giz-to-dodo ratio, tamper-sealed with <strong>₦0 hidden takeaway-pack fee</strong>.</p>
             <ul class="why-list">
-              <li><span class="ico" aria-hidden="true">🍌</span><div><b>Sweet, golden dodo</b><span>Ripe plantain fried until it caramelises.</span></div></li>
-              <li><span class="ico" aria-hidden="true">🔥</span><div><b>Tender, peppery giz</b><span>Seasoned, boiled soft, then fried for a light bite.</span></div></li>
-              <li><span class="ico" aria-hidden="true">🫑</span><div><b>Proper pepper sauce</b><span>Scotch bonnet, tomato, bell peppers and onions.</span></div></li>
+              <li><span class="ico" aria-hidden="true">🔥</span><div><b>Tender giz, never padded</b><span>Boiled soft then lightly fried — real meat in every scoop, not 90% plantain.</span></div></li>
+              <li><span class="ico" aria-hidden="true">🍌</span><div><b>Sweet dodo &amp; proper pepper</b><span>Caramelised ripe plantain tossed in scotch bonnet, bell peppers &amp; onions.</span></div></li>
+              <li><span class="ico" aria-hidden="true">🔒</span><div><b>Tamper-sealed · ₦0 pack fee</b><span>Takeaway bowl and tamper seal included in the price you see.</span></div></li>
             </ul>
             <div class="spot-price"><strong>₦4,500</strong><span>Regular pack · Mini from ₦3,000</span></div>
             <div class="hero-ctas">
-              <button class="btn btn-primary" id="spot-get-gizdodo" data-pick="gizdodo">Customise GIZDODO</button>
-              <button class="btn btn-ghost" id="spot-quick-add-gizdodo" data-quick-add="gizdodo">Quick add Regular · ₦4,500</button>
+              <button type="button" class="btn btn-primary" id="spot-get-gizdodo" data-pick="gizdodo">Customise GIZDODO</button>
+              <button type="button" class="btn btn-ghost" id="spot-quick-add-gizdodo" data-quick-add="gizdodo">Quick add Regular · ₦4,500</button>
             </div>
           </div>
         </article>
@@ -138,70 +247,291 @@
         <div class="section-head reveal">
           <p class="eyebrow">The menu</p>
           <h2 id="menu-title">Every giz, your way.</h2>
-          <p class="lede">Every dish comes in Mini, Regular, Big Boy or Party Tray. Tap <strong>+</strong> to quick-add a Regular pack or customise yours.</p>
+          <p class="lede">Prices below show our popular <strong>Regular</strong> pack (Mini, Big Boy &amp; Party Tray inside Customise). Tap <strong>+ Reg</strong> to quick-add a Regular pack.</p>
         </div>
 
         <div class="menu-grid" id="menu-grid">
-          <article class="dish reveal">
+          <article class="dish reveal" data-dish-card="gizdodo">
             <span class="dish-badge">Recommended</span>
-            <div class="dish-media"><img src="assets/gizdodo.jpg" alt="GIZDODO" loading="lazy" width="1152" height="864" /></div>
+            <div class="dish-media">
+              <picture style="display:contents">
+                <source type="image/webp" srcset="assets/gizdodo-480.webp 480w, assets/gizdodo-800.webp 800w" sizes="(max-width: 639px) 92vw, (max-width: 1179px) 46vw, 270px" />
+                <img src="assets/gizdodo.jpg" alt="GIZDODO" loading="lazy" decoding="async" width="1100" height="825" />
+              </picture>
+            </div>
             <div class="dish-body">
               <h3>GIZDODO</h3>
-              <p>Gizzard and fried ripe plantain tossed in our house pepper sauce with bell peppers.</p>
+              <p>Generous gizzard and fried ripe plantain tossed in our house pepper sauce with bell peppers.</p>
               <div class="dish-foot">
-                <span class="dish-price">from<strong>₦3,000</strong></span>
+                <span class="dish-price">Regular<strong>₦4,500</strong><small class="dish-subprice">Mini from ₦3,000</small></span>
                 <div class="dish-actions">
-                  <button class="btn-quick" id="menu-quick-gizdodo" data-quick-add="gizdodo" title="Quick add Regular GIZDODO (₦4,500)" aria-label="Quick add Regular GIZDODO">+</button>
-                  <button class="btn btn-primary" id="menu-customise-gizdodo" data-pick="gizdodo">Customise</button>
+                  <button type="button" class="btn-quick" id="menu-quick-gizdodo" data-quick-add="gizdodo" title="Quick add Regular GIZDODO (₦4,500)" aria-label="Quick add Regular GIZDODO (₦4,500)">+ Reg</button>
+                  <button type="button" class="btn btn-primary" id="menu-customise-gizdodo" data-pick="gizdodo">Customise</button>
                 </div>
               </div>
             </div>
           </article>
 
-          <article class="dish reveal">
-            <div class="dish-media"><img src="assets/peppered-gizzard.jpg" alt="Peppered gizzard with onions" loading="lazy" width="1024" height="1024" /></div>
+          <article class="dish reveal" data-dish-card="peppered">
+            <div class="dish-media">
+              <picture style="display:contents">
+                <source type="image/webp" srcset="assets/peppered-gizzard-480.webp 480w, assets/peppered-gizzard-800.webp 800w" sizes="(max-width: 639px) 92vw, (max-width: 1179px) 46vw, 270px" />
+                <img src="assets/peppered-gizzard.jpg" alt="Peppered gizzard with onions" loading="lazy" decoding="async" width="1024" height="1024" />
+              </picture>
+            </div>
             <div class="dish-body">
               <h3>Peppered Giz</h3>
-              <p>Just the giz, fried and coated in hot scotch bonnet sauce with onions.</p>
+              <p>Just the giz, boiled tender, lightly fried and coated in hot scotch bonnet sauce with onions.</p>
               <div class="dish-foot">
-                <span class="dish-price">from<strong>₦2,500</strong></span>
+                <span class="dish-price">Regular<strong>₦4,000</strong><small class="dish-subprice">Mini from ₦2,500</small></span>
                 <div class="dish-actions">
-                  <button class="btn-quick" id="menu-quick-peppered" data-quick-add="peppered" title="Quick add Regular Peppered Giz (₦4,000)" aria-label="Quick add Regular Peppered Giz">+</button>
-                  <button class="btn btn-ghost" id="menu-customise-peppered" data-pick="peppered">Customise</button>
+                  <button type="button" class="btn-quick" id="menu-quick-peppered" data-quick-add="peppered" title="Quick add Regular Peppered Giz (₦4,000)" aria-label="Quick add Regular Peppered Giz (₦4,000)">+ Reg</button>
+                  <button type="button" class="btn btn-ghost" id="menu-customise-peppered" data-pick="peppered">Customise</button>
                 </div>
               </div>
             </div>
           </article>
 
-          <article class="dish reveal">
-            <div class="dish-media"><img src="assets/suya-giz-sticks.jpg" alt="Suya spiced gizzard skewers with onions and tomatoes" loading="lazy" width="1024" height="1024" /></div>
+          <article class="dish reveal" data-dish-card="suya">
+            <div class="dish-media">
+              <picture style="display:contents">
+                <source type="image/webp" srcset="assets/suya-giz-sticks-480.webp 480w, assets/suya-giz-sticks-800.webp 800w" sizes="(max-width: 639px) 92vw, (max-width: 1179px) 46vw, 270px" />
+                <img src="assets/suya-giz-sticks.jpg" alt="Suya spiced gizzard skewers with onions and tomatoes" loading="lazy" decoding="async" width="1024" height="1024" />
+              </picture>
+            </div>
             <div class="dish-body">
               <h3>Suya Giz Sticks</h3>
-              <p>Grilled gizzard skewers coated in yaji spice, served with onions, tomato and cabbage.</p>
+              <p>4 grilled gizzard skewers coated in peanut yaji spice, served with onions, tomato and cabbage.</p>
               <div class="dish-foot">
-                <span class="dish-price">from<strong>₦2,000</strong></span>
+                <span class="dish-price">Regular<strong>₦3,800</strong><small class="dish-subprice">Mini from ₦2,000</small></span>
                 <div class="dish-actions">
-                  <button class="btn-quick" id="menu-quick-suya" data-quick-add="suya" title="Quick add Regular Suya Giz Sticks (₦4,000)" aria-label="Quick add Regular Suya Giz Sticks">+</button>
-                  <button class="btn btn-ghost" id="menu-customise-suya" data-pick="suya">Customise</button>
+                  <button type="button" class="btn-quick" id="menu-quick-suya" data-quick-add="suya" title="Quick add Regular Suya Giz Sticks (₦3,800)" aria-label="Quick add Regular Suya Giz Sticks (₦3,800)">+ Reg</button>
+                  <button type="button" class="btn btn-ghost" id="menu-customise-suya" data-pick="suya">Customise</button>
                 </div>
               </div>
             </div>
           </article>
 
-          <article class="dish reveal">
-            <div class="dish-media"><img src="assets/giz-jollof-combo.jpg" alt="Jollof rice topped with gizdodo and a bottle of zobo" loading="lazy" width="1024" height="1024" /></div>
+          <article class="dish reveal" data-dish-card="combo">
+            <span class="dish-badge dish-saving">Save ₦300</span>
+            <div class="dish-media">
+              <picture style="display:contents">
+                <source type="image/webp" srcset="assets/giz-jollof-combo-480.webp 480w, assets/giz-jollof-combo-800.webp 800w" sizes="(max-width: 639px) 92vw, (max-width: 1179px) 46vw, 270px" />
+                <img src="assets/giz-jollof-combo.jpg" alt="Jollof rice topped with gizdodo and a bottle of zobo" loading="lazy" decoding="async" width="1024" height="1024" />
+              </picture>
+            </div>
             <div class="dish-body">
               <h3>Giz Jollof Combo</h3>
-              <p>Smoky party jollof with GIZDODO on top and a chilled zobo. A complete meal.</p>
+              <p>Smoky party jollof with GIZDODO on top and a chilled 50cl zobo. A complete meal (Party Tray drinks separate).</p>
               <div class="dish-foot">
-                <span class="dish-price">from<strong>₦5,000</strong></span>
+                <span class="dish-price">Regular<strong>₦6,500</strong><small class="dish-subprice">Mini from ₦5,000</small></span>
                 <div class="dish-actions">
-                  <button class="btn-quick" id="menu-quick-combo" data-quick-add="combo" title="Quick add Regular Giz Jollof Combo (₦6,500)" aria-label="Quick add Regular Giz Jollof Combo">+</button>
-                  <button class="btn btn-ghost" id="menu-customise-combo" data-pick="combo">Customise</button>
+                  <button type="button" class="btn-quick" id="menu-quick-combo" data-quick-add="combo" title="Quick add Regular Giz Jollof Combo (₦6,500)" aria-label="Quick add Regular Giz Jollof Combo (₦6,500)">+ Reg</button>
+                  <button type="button" class="btn btn-ghost" id="menu-customise-combo" data-pick="combo">Customise</button>
                 </div>
               </div>
             </div>
           </article>
+        </div>
+
+        <!-- Same-day Squad Bundles -->
+        <div class="bundles-strip reveal" id="bundles-strip" aria-label="Same-day sharing bundles">
+          <article class="bundle-card">
+            <div>
+              <span class="dish-saving">Save ₦600</span>
+              <h3>Duo Gizdodo Pack</h3>
+              <p>2× Regular GIZDODO + 2× Chilled Zobo (50cl). Ready same day for two.</p>
+            </div>
+            <div class="bundle-foot">
+              <span class="dish-price"><strong>₦10,000</strong><small class="dish-subprice">Normally ₦10,600</small></span>
+              <button type="button" class="btn btn-primary" id="bundle-add-duo" data-bundle-add="duo">Add Duo Pack</button>
+            </div>
+          </article>
+
+          <article class="bundle-card">
+            <div>
+              <span class="dish-saving">Save ₦1,000</span>
+              <h3>Squad Hangout Box</h3>
+              <p>2× Big Boy GIZDODO + 1× Regular Suya Giz + 4× Chilled Zobo (50cl). Feeds 3–4 + unlocks ₦500 off delivery.</p>
+            </div>
+            <div class="bundle-foot">
+              <span class="dish-price"><strong>₦21,000</strong><small class="dish-subprice">Normally ₦22,000</small></span>
+              <button type="button" class="btn btn-primary" id="bundle-add-squad" data-bundle-add="squad">Add Squad Box</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PORTION & SUYA GUIDE ================= -->
+    <section class="section" id="portions" aria-labelledby="portions-title" style="padding-top:0">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Visual size guide</p>
+          <h2 id="portions-title">See your pack size &amp; suya sticks.</h2>
+          <p class="lede">No guesswork — see our real takeaway containers (500ml pack to 4L tray) and exact Suya Giz skewer counts (2 to 25 sticks). Tap any card to build it straight away.</p>
+        </div>
+
+        <div class="portion-group">
+          <div class="portion-group-head">
+            <h3>Food pack containers</h3>
+            <span>GIZDODO · Peppered Giz · Jollof Combo</span>
+          </div>
+          <div class="portion-grid" id="pack-guide-grid">
+            <article class="portion-card reveal">
+              <div class="portion-media">
+                <picture style="display:contents">
+                  <source type="image/webp" srcset="assets/pack-mini-480.webp 480w, assets/pack-mini-800.webp 800w" sizes="(max-width: 479px) 92vw, (max-width: 1079px) 46vw, 270px" />
+                  <img src="assets/pack-mini.jpg" alt="Mini 500ml takeaway container of GIZDODO" width="800" height="600" loading="lazy" decoding="async" />
+                </picture>
+                <span class="portion-pill">500ml pack</span>
+              </div>
+              <div class="portion-body">
+                <h4>Mini · 500ml Pack</h4>
+                <p>~8–10 pcs · 1 light serving. Ideal for a quick solo bite.</p>
+                <div class="portion-foot">
+                  <span class="dish-price">GIZDODO<strong>₦3,000</strong></span>
+                  <button type="button" class="btn btn-ghost" data-pick="gizdodo" data-pick-size="mini">Pick Mini</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="portion-card reveal">
+              <div class="portion-media">
+                <picture style="display:contents">
+                  <source type="image/webp" srcset="assets/pack-regular-480.webp 480w, assets/pack-regular-800.webp 800w" sizes="(max-width: 479px) 92vw, (max-width: 1079px) 46vw, 270px" />
+                  <img src="assets/pack-regular.jpg" alt="Regular 750ml takeaway pack of GIZDODO" width="800" height="600" loading="lazy" decoding="async" />
+                </picture>
+                <span class="portion-pill">750ml pack</span>
+                <span class="portion-pill pop">Most popular</span>
+              </div>
+              <div class="portion-body">
+                <h4>Regular · 750ml Pack</h4>
+                <p>~15–18 pcs · 1 person. Our #1 everyday meal portion.</p>
+                <div class="portion-foot">
+                  <span class="dish-price">GIZDODO<strong>₦4,500</strong></span>
+                  <button type="button" class="btn btn-primary" data-pick="gizdodo" data-pick-size="regular">Pick Regular</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="portion-card reveal">
+              <div class="portion-media">
+                <picture style="display:contents">
+                  <source type="image/webp" srcset="assets/pack-bigboy-480.webp 480w, assets/pack-bigboy-800.webp 800w" sizes="(max-width: 479px) 92vw, (max-width: 1079px) 46vw, 270px" />
+                  <img src="assets/pack-bigboy.jpg" alt="Big Boy 1L loaded takeaway bowl of GIZDODO" width="800" height="600" loading="lazy" decoding="async" />
+                </picture>
+                <span class="portion-pill">1L bowl</span>
+              </div>
+              <div class="portion-body">
+                <h4>Big Boy · 1L Bowl</h4>
+                <p>~25+ pcs · 1–2 people. Loaded bowl for proper hunger.</p>
+                <div class="portion-foot">
+                  <span class="dish-price">GIZDODO<strong>₦7,500</strong></span>
+                  <button type="button" class="btn btn-ghost" data-pick="gizdodo" data-pick-size="bigboy">Pick Big Boy</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="portion-card reveal">
+              <div class="portion-media">
+                <picture style="display:contents">
+                  <source type="image/webp" srcset="assets/pack-party-480.webp 480w, assets/pack-party-800.webp 800w" sizes="(max-width: 479px) 92vw, (max-width: 1079px) 46vw, 270px" />
+                  <img src="assets/pack-party.jpg" alt="Party Tray 4L foil catering tray of GIZDODO" width="800" height="600" loading="lazy" decoding="async" />
+                </picture>
+                <span class="portion-pill">4L foil tray</span>
+              </div>
+              <div class="portion-body">
+                <h4>Party Tray · 4L Foil Tray</h4>
+                <p>Feeds 8–10 people · hangouts &amp; owambe (24h notice).</p>
+                <div class="portion-foot">
+                  <span class="dish-price">GIZDODO<strong>₦25,000</strong></span>
+                  <button type="button" class="btn btn-ghost" data-pick="gizdodo" data-pick-size="party">Pick Party Tray</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="portion-group">
+          <div class="portion-group-head">
+            <h3>Suya Giz stick counts</h3>
+            <span>Exact grilled skewers per portion</span>
+          </div>
+          <div class="portion-grid" id="suya-guide-grid">
+            <article class="portion-card reveal">
+              <div class="portion-media">
+                <picture style="display:contents">
+                  <source type="image/webp" srcset="assets/suya-mini-480.webp 480w, assets/suya-mini-800.webp 800w" sizes="(max-width: 479px) 92vw, (max-width: 1079px) 46vw, 270px" />
+                  <img src="assets/suya-mini.jpg" alt="Mini Suya Giz: 2 grilled yaji-spiced gizzard skewers" width="800" height="600" loading="lazy" decoding="async" />
+                </picture>
+                <span class="portion-pill suya-pill">2 Sticks</span>
+              </div>
+              <div class="portion-body">
+                <h4>Mini · 2 Sticks</h4>
+                <p>2 yaji-spiced grilled skewers with fresh onions &amp; tomato.</p>
+                <div class="portion-foot">
+                  <span class="dish-price">Suya Giz<strong>₦2,000</strong></span>
+                  <button type="button" class="btn btn-ghost" data-pick="suya" data-pick-size="mini">Pick 2 sticks</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="portion-card reveal">
+              <div class="portion-media">
+                <picture style="display:contents">
+                  <source type="image/webp" srcset="assets/suya-regular-480.webp 480w, assets/suya-regular-800.webp 800w" sizes="(max-width: 479px) 92vw, (max-width: 1079px) 46vw, 270px" />
+                  <img src="assets/suya-regular.jpg" alt="Regular Suya Giz: 4 grilled yaji-spiced gizzard skewers" width="800" height="600" loading="lazy" decoding="async" />
+                </picture>
+                <span class="portion-pill suya-pill">4 Sticks</span>
+                <span class="portion-pill pop">Save ₦200</span>
+              </div>
+              <div class="portion-body">
+                <h4>Regular · 4 Sticks</h4>
+                <p>4 grilled skewers · 1 person. Saves ₦200 vs two Minis.</p>
+                <div class="portion-foot">
+                  <span class="dish-price">Suya Giz<strong>₦3,800</strong></span>
+                  <button type="button" class="btn btn-primary" data-pick="suya" data-pick-size="regular">Pick 4 sticks</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="portion-card reveal">
+              <div class="portion-media">
+                <picture style="display:contents">
+                  <source type="image/webp" srcset="assets/suya-bigboy-480.webp 480w, assets/suya-bigboy-800.webp 800w" sizes="(max-width: 479px) 92vw, (max-width: 1079px) 46vw, 270px" />
+                  <img src="assets/suya-bigboy.jpg" alt="Big Boy Suya Giz: 7 grilled yaji-spiced gizzard skewers" width="800" height="600" loading="lazy" decoding="async" />
+                </picture>
+                <span class="portion-pill suya-pill">7 Sticks</span>
+              </div>
+              <div class="portion-body">
+                <h4>Big Boy · 7 Sticks</h4>
+                <p>7 loaded skewers · 1–2 people with extra yaji &amp; veggies.</p>
+                <div class="portion-foot">
+                  <span class="dish-price">Suya Giz<strong>₦6,500</strong></span>
+                  <button type="button" class="btn btn-ghost" data-pick="suya" data-pick-size="bigboy">Pick 7 sticks</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="portion-card reveal">
+              <div class="portion-media">
+                <picture style="display:contents">
+                  <source type="image/webp" srcset="assets/suya-party-480.webp 480w, assets/suya-party-800.webp 800w" sizes="(max-width: 479px) 92vw, (max-width: 1079px) 46vw, 270px" />
+                  <img src="assets/suya-party.jpg" alt="Party Tray Suya Giz: 25 grilled yaji-spiced gizzard skewers in a foil tray" width="800" height="600" loading="lazy" decoding="async" />
+                </picture>
+                <span class="portion-pill suya-pill">25 Sticks</span>
+              </div>
+              <div class="portion-body">
+                <h4>Party Tray · 25 Sticks</h4>
+                <p>25 grilled skewers in a 4L tray · feeds 8–10 (24h notice).</p>
+                <div class="portion-foot">
+                  <span class="dish-price">Suya Giz<strong>₦22,000</strong></span>
+                  <button type="button" class="btn btn-ghost" data-pick="suya" data-pick-size="party">Pick 25 sticks</button>
+                </div>
+              </div>
+            </article>
+          </div>
         </div>
       </div>
     </section>
@@ -214,6 +544,22 @@
           <h2 id="build-title">Pack am the way you like.</h2>
         </div>
 
+        <div class="reorder-banner" id="reorder-banner" hidden>
+          <div>
+            <strong>Order again</strong>
+            <span id="reorder-summary">Your last pack</span>
+          </div>
+          <button type="button" class="btn btn-primary" id="reorder-btn">Reorder last pack</button>
+        </div>
+
+        <div class="edit-banner" id="edit-banner" tabindex="-1" hidden>
+          <div>
+            <strong>Editing pack</strong>
+            <span id="edit-banner-text">Update your options below and save changes.</span>
+          </div>
+          <button type="button" class="btn btn-ghost" id="cancel-edit-btn">Cancel edit</button>
+        </div>
+
         <form class="builder" id="builder-form" novalidate>
           <div class="builder-panel">
             <fieldset class="step">
@@ -223,7 +569,7 @@
 
             <fieldset class="step">
               <legend><span class="step-num">2</span>Portion size</legend>
-              <div class="choice-grid" id="size-options"></div>
+              <div class="choice-grid sizes" id="size-options"></div>
             </fieldset>
 
             <fieldset class="step">
@@ -238,12 +584,20 @@
 
             <div class="field">
               <label for="item-note">Note for the kitchen (optional)</label>
-              <textarea id="item-note" maxlength="500" placeholder="e.g. no onions, extra sauce on the side, bulk party timing"></textarea>
+              <textarea id="item-note" maxlength="500" placeholder="e.g. no onions, extra sauce on the side, allergy note, bulk party timing"></textarea>
             </div>
+
+            <p class="allergen-note" id="allergen-note">100% halal chicken gizzard (Shaki add-on is halal beef tripe; zero pork) · Allergens: Suya spice (yaji) contains groundnuts (peanuts); Boiled egg &amp; Coleslaw (mayo) contain egg. Flag any allergy in your kitchen note.</p>
           </div>
 
-          <aside class="summary" aria-live="polite" aria-label="Pack summary">
-            <div class="summary-media"><img id="summary-img" src="assets/gizdodo.jpg" alt="" width="1152" height="864" /></div>
+          <aside class="summary" aria-label="Pack summary">
+            <div class="summary-media">
+              <picture style="display:contents">
+                <source id="summary-img-webp" type="image/webp" srcset="assets/pack-regular-480.webp 480w, assets/pack-regular-800.webp 800w" sizes="(max-width: 899px) 92vw, 320px" />
+                <img id="summary-img" src="assets/pack-regular.jpg" alt="" width="800" height="600" loading="lazy" decoding="async" />
+              </picture>
+              <span class="summary-size-badge" id="summary-size-badge">750ml pack</span>
+            </div>
             <div>
               <p class="eyebrow" id="summary-size">Regular</p>
               <h3 id="summary-title">GIZDODO</h3>
@@ -253,17 +607,34 @@
               <span>How many packs?</span>
               <div class="stepper">
                 <button type="button" id="qty-minus" aria-label="Decrease packs">−</button>
-                <output id="qty-value" aria-live="polite">1</output>
+                <input type="number" id="qty-value" class="qty-input" min="1" max="999" value="1" inputmode="numeric" aria-label="Number of packs" />
                 <button type="button" id="qty-plus" aria-label="Increase packs">+</button>
               </div>
             </div>
             <div class="summary-total">
               <span>Total</span>
-              <strong id="summary-total">₦4,500</strong>
+              <strong id="summary-total" aria-live="polite" aria-atomic="true">₦4,500</strong>
             </div>
             <button type="submit" class="btn btn-primary btn-block" id="add-to-pack-btn">Add to my pack · ₦4,500</button>
           </aside>
         </form>
+      </div>
+    </section>
+
+    <!-- ================= BULK / OWAMBE ================= -->
+    <section class="section" id="bulk" aria-labelledby="bulk-title" style="padding-top:0">
+      <div class="container">
+        <div class="bulk-band reveal">
+          <div>
+            <p class="eyebrow">Owambe &amp; Office Bulk Orders</p>
+            <h2 id="bulk-title">Ordering 10+ packs or Party Trays?</h2>
+            <p class="lede">Friday office lunches, birthdays, house hangouts, and events across Lagos. Enjoy <strong>5% off 10+ packs</strong>, corporate invoices on request, and a <strong>50% booking deposit</strong> to lock your 24h prep slot.</p>
+          </div>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" id="bulk-wa-btn" href="https://wa.me/2349078155591?text=Hi%20GIZ%20ON%20D%20GO%2C%20I%27d%20like%20to%20book%20a%20bulk%20%2F%20event%20order%3A%0A-%20Event%20date%20%26%20time%3A%20%0A-%20Guests%20%2F%20packs%20(10%2B%20or%20Party%20Trays)%3A%20%0A-%20Lagos%20venue%20area%3A%20%0A-%20Corporate%20invoice%20needed%3F%20Yes%20%2F%20No" target="_blank" rel="noopener">Book bulk on WhatsApp</a>
+            <button type="button" class="btn btn-ghost" id="bulk-build-party" data-pick-party="gizdodo">Build a Party Tray</button>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -275,9 +646,9 @@
           <h2 id="how-title">Order in 3 quick steps.</h2>
         </div>
         <div class="steps-grid">
-          <div class="how reveal"><h3>Pick your giz</h3><p>Choose a dish and a portion size. Not sure? Go for GIZDODO, it's our most popular.</p></div>
-          <div class="how reveal"><h3>Add your extras</h3><p>Extra dodo, jollof, boiled egg, shaki, zobo or Chapman. Choose your heat level too.</p></div>
-          <div class="how reveal"><h3>Send on WhatsApp</h3><p>Your order goes to us on WhatsApp (+2349078155591), already written out. We confirm, you pay, and your food is on its way.</p></div>
+          <div class="how reveal"><h3>Pick your giz</h3><p>Choose a dish, portion size, or Squad Bundle. Not sure? Go for GIZDODO, our #1 bestseller.</p></div>
+          <div class="how reveal"><h3>Add your extras</h3><p>Extra dodo, jollof, boiled egg, shaki (beef tripe), zobo, Chapman, or chilled drinks — plus your heat level.</p></div>
+          <div class="how reveal"><h3>Send on WhatsApp</h3><p>See your upfront estimate, tap WhatsApp (+2349078155591), and pay only after we confirm your order.</p></div>
         </div>
       </div>
     </section>
@@ -290,22 +661,22 @@
           <h2 id="reviews-title">Clean prep. Proper pepper.</h2>
         </div>
         <div class="promise-strip reveal">
-          <div class="promise-item"><span class="p-ico" aria-hidden="true">🧼</span><div><b>Cleaned &amp; boiled tender</b><span>Thoroughly washed, trimmed, and simmered soft — never rubbery.</span></div></div>
-          <div class="promise-item"><span class="p-ico" aria-hidden="true">🍳</span><div><b>Fried fresh to order</b><span>Your dodo and giz hit the pan hot, never microwaved leftovers.</span></div></div>
-          <div class="promise-item"><span class="p-ico" aria-hidden="true">📦</span><div><b>Sealed hot, zero leaks</b><span>Packed tight so your pepper sauce arrives in the bowl, not the bag.</span></div></div>
+          <div class="promise-item"><span class="p-ico" aria-hidden="true">🧼</span><div><b>Cleaned &amp; boiled tender</b><span>Thoroughly washed, trimmed, and simmered soft — never rubbery. Zobo &amp; Chapman brewed fresh and sealed.</span></div></div>
+          <div class="promise-item"><span class="p-ico" aria-hidden="true">🔒</span><div><b>Tamper-sealed · ₦0 pack fee</b><span>Fried fresh to order in tamper-evident containers with zero hidden takeaway-pack charge.</span></div></div>
+          <div class="promise-item"><span class="p-ico" aria-hidden="true">✅</span><div><b>30-min replacement guarantee</b><span>Double-checked against your order ref. Missing or wrong item? Share a photo within 30 mins for a fast fix or refund.</span></div></div>
         </div>
         <div class="reviews-grid">
           <article class="review-card reveal">
-            <blockquote>“The Big Boy GIZDODO with extra dodo and cold zobo carried my whole Friday night. Gizzard was actually soft, not chewing gum.”</blockquote>
-            <div class="review-meta"><span>Tunde O. · Lekki</span><strong>★★★★★</strong></div>
+            <blockquote>“The Big Boy GIZDODO with extra dodo and cold zobo carried my whole Friday night. Gizzard was actually soft, not chewing gum, and plenty giz inside.”</blockquote>
+            <div class="review-meta"><span>Tunde O. · Yaba (Launch taster · Big Boy GIZDODO)</span><strong role="img" aria-label="5 out of 5 stars">★★★★★</strong></div>
           </article>
           <article class="review-card reveal">
-            <blockquote>“Ordered a Party Tray for my sister’s hangout and everybody kept asking who made the gizdodo. Delivered right on time.”</blockquote>
-            <div class="review-meta"><span>Chidinma A. · Yaba</span><strong>★★★★★</strong></div>
+            <blockquote>“Pre-ordered a Party Tray for my sister’s hangout in Surulere and everybody kept asking who made the gizdodo. Sealed clean and arrived hot.”</blockquote>
+            <div class="review-meta"><span>Chidinma A. · Surulere (Launch taster · Party Tray)</span><strong role="img" aria-label="5 out of 5 stars">★★★★★</strong></div>
           </article>
           <article class="review-card reveal">
-            <blockquote>“No stress at all — picked my extras on the site, tapped WhatsApp, and food landed hot in 25 minutes. Wahala heat no dey joke!”</blockquote>
-            <div class="review-meta"><span>Seyi K. · Ikeja</span><strong>★★★★★</strong></div>
+            <blockquote>“No stress — picked my extras on the site, tapped WhatsApp, paid after confirmation and my Mainland delivery landed right on schedule. Wahala heat no dey joke!”</blockquote>
+            <div class="review-meta"><span>Seyi K. · Ikeja (Launch taster · Giz Jollof Combo)</span><strong role="img" aria-label="5 out of 5 stars">★★★★★</strong></div>
           </article>
         </div>
       </div>
@@ -320,24 +691,28 @@
         </div>
         <div class="faq reveal">
           <details>
-            <summary id="faq-delivery">Do you deliver?</summary>
-            <p>Yes. You can pick up for free or have it delivered by dispatch rider. The delivery fee depends on where you are, and we confirm it on WhatsApp before you pay.</p>
+            <summary id="faq-delivery">Do you deliver, how long does it take, and how much is delivery?</summary>
+            <p>Yes. Pickup from our Lagos Mainland Pickup Hub is free (₦0, ready in ~20–25 mins; exact street &amp; Google Maps pin sent on WhatsApp confirmation). Dispatch across Lagos runs ₦1,500 Mainland Central (~35–50 mins), ₦2,500 VI / Ikoyi / Lekki Ph 1 (~60–90 mins), or ₦3,000 Ajah / Outer Lagos (~60–90 mins). Spend ₦15,000+ on food to unlock ₦500 off delivery. Last same-day dispatch closes 45 mins before kitchen close.</p>
           </details>
           <details>
-            <summary id="faq-payment">How do I pay?</summary>
-            <p>Bank transfer, POS on pickup, or cash. We send our account details when we confirm your order on WhatsApp.</p>
+            <summary id="faq-payment">How do I pay? Do I need to enter my card?</summary>
+            <p>No card needed on this website. All Delivery orders, Party Trays, and orders ₦20,000+ are paid via Bank transfer after we confirm on WhatsApp (+2349078155591) to our verified GIZ ON D GO business account — the kitchen starts frying once your transfer alert lands. Pickup orders under ₦20,000 can also pay by POS or Cash on collection.</p>
           </details>
           <details>
-            <summary id="faq-party">Can I order for a party or event?</summary>
-            <p>Yes. Party Trays feed 8 to 10 people. For trays or large orders, please order at least 24 hours ahead so we can make everything fresh.</p>
+            <summary id="faq-party">Can I order for a party or office lunch?</summary>
+            <p>Yes. Party Trays (4L foil tray) feed 8–10 people, and orders of 10+ packs get 5% off with corporate invoices available. Please schedule Party Trays and 10+ pack bulk orders at least 24 hours ahead (50% deposit confirms booking).</p>
           </details>
           <details>
             <summary id="faq-spice">How hot is "Wahala"?</summary>
-            <p>Very hot. Normal is the classic Naija pepper level. If you're not sure, pick Mild and ask for extra pepper sauce on the side.</p>
+            <p>Very hot (scotch bonnet fire). Normal is the classic Naija pepper level. If you're not sure, pick Mild and ask for extra pepper sauce on the side.</p>
           </details>
           <details>
-            <summary id="faq-what">What exactly is gizdodo?</summary>
-            <p>Gizdodo is a Nigerian dish of fried gizzard and fried ripe plantain (dodo) in a pepper sauce with bell peppers and onions. People eat it on its own, as small chops, or with jollof rice.</p>
+            <summary id="faq-halal">Is the gizzard halal? Any allergens?</summary>
+            <p>Yes — 100% halal chicken gizzard (our optional Shaki add-on is halal beef tripe, with zero pork in our kitchen). Allergen notice: Suya spice (yaji) contains groundnuts (peanuts), and Boiled egg &amp; Coleslaw (mayo) contain egg. Mention any allergy in your kitchen note.</p>
+          </details>
+          <details>
+            <summary id="faq-ratio">Are there hidden pack fees, and how much gizzard do I actually get?</summary>
+            <p>Zero hidden fees — your microwave-safe takeaway bowl and tamper-evident seal are included (₦0 extra pack charge). Every GIZDODO pack is measured for a generous giz-to-dodo ratio (~8–10 pcs in Mini, ~15–18 pcs in Regular, ~25+ pcs in Big Boy) so you get real tender gizzard in every scoop.</p>
           </details>
         </div>
       </div>
@@ -352,7 +727,7 @@
             <p>One GIZDODO, extra dodo, cold zobo. You can thank us later.</p>
           </div>
           <div class="hero-ctas">
-            <button class="btn btn-primary" id="cta-order-btn" data-pick="gizdodo">Start my order</button>
+            <button type="button" class="btn btn-primary" id="cta-order-btn" data-pick="gizdodo">Start my order</button>
             <a class="btn btn-ghost" id="cta-wa-btn" href="https://wa.me/2349078155591" data-wa-link>Chat on WhatsApp</a>
           </div>
         </div>
@@ -373,25 +748,30 @@
             </svg>
             <span class="brand-word">GIZ <span>ON D</span> GO</span>
           </a>
-          <p style="margin-top:1rem;max-width:22rem">Peppered gizzard in portions, made fresh and ready when you are. Home of GIZDODO.</p>
+          <p style="margin-top:1rem;max-width:22rem">Peppered gizzard in portions, made fresh and ready when you are. Home of GIZDODO. Pay only after WhatsApp confirmation to our verified business account.</p>
         </div>
         <div>
-          <h4>Hours</h4>
-          <ul><li>Mon to Sat: 11am – 9pm</li><li>Sunday: 2pm – 8pm</li></ul>
-        </div>
-        <div>
-          <h4>Order &amp; Contact</h4>
+          <h3>Hours (WAT)</h3>
           <ul>
-            <li>Lagos, Nigeria</li>
+            <li>Mon to Sat: 11am – 9pm</li>
+            <li>Sunday: 2pm – 8pm</li>
+            <li>Last delivery: 45m before close</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Pickup &amp; Contact</h3>
+          <ul>
+            <li><strong style="color:var(--cream-100);font-weight:600">Lagos Mainland Pickup Hub</strong></li>
+            <li>Exact street &amp; Maps pin sent on WhatsApp confirmation</li>
             <li><a href="https://wa.me/2349078155591" id="footer-whatsapp" data-wa-link>WhatsApp: +2349078155591</a></li>
             <li><a href="tel:+2349078155591" id="footer-call">Call: +2349078155591</a></li>
           </ul>
         </div>
         <div>
-          <h4>Follow</h4>
-          <ul>
-            <li><a href="https://instagram.com/" id="footer-instagram" target="_blank" rel="noopener">Instagram</a></li>
-            <li><a href="https://tiktok.com/" id="footer-tiktok" target="_blank" rel="noopener">TikTok</a></li>
+          <h3 id="footer-social-heading">Order Desk</h3>
+          <ul id="footer-social-list">
+            <li><a href="https://wa.me/2349078155591" id="footer-desk-wa" data-wa-link>WhatsApp Desk: +2349078155591</a></li>
+            <li><a href="#bulk">Owambe &amp; Office Catering</a></li>
           </ul>
         </div>
       </div>
@@ -403,75 +783,139 @@
   </footer>
 
   <!-- Mobile sticky bar -->
-  <div class="mobile-bar" id="mobile-bar">
-    <div><small>Your pack</small><strong id="mobile-bar-total">₦0</strong></div>
-    <button class="btn btn-primary" id="mobile-bar-btn">View order</button>
+  <div class="mobile-bar" id="mobile-bar" inert>
+    <div><small id="mobile-bar-label">Your pack</small><strong id="mobile-bar-total">₦0</strong></div>
+    <button type="button" class="btn btn-primary" id="mobile-bar-btn">View order</button>
   </div>
 
   <!-- ================= CART DRAWER ================= -->
   <div class="scrim" id="scrim"></div>
-  <aside class="drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true">
+  <aside class="drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true" inert>
     <div class="drawer-head">
       <h2 id="drawer-title">Your pack</h2>
       <div class="drawer-head-actions">
-        <button type="button" class="clear-pack-btn" id="cart-clear-btn" hidden>Clear</button>
-        <button class="icon-btn" id="cart-close-btn" aria-label="Close">
+        <button type="button" class="icon-btn" id="cart-close-btn" aria-label="Close your pack">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
         </button>
       </div>
     </div>
     <div class="drawer-body">
+      <div class="kitchen-banner" id="kitchen-drawer-note" hidden></div>
       <ul class="cart-items" id="cart-items"></ul>
+      <div class="clear-pack-row" id="clear-pack-row" hidden>
+        <button type="button" class="clear-pack-btn" id="cart-clear-btn">Clear pack</button>
+      </div>
+
       <div class="empty-cart" id="empty-cart">
         <span class="big" aria-hidden="true">🍽️</span>
         <p>Your pack is empty. Start with our favourite.</p>
-        <button class="btn btn-primary" id="empty-add-gizdodo" data-pick="gizdodo">Add GIZDODO</button>
+        <button type="button" class="btn btn-primary" id="empty-add-gizdodo" data-pick="gizdodo">Add GIZDODO</button>
+        <button type="button" class="btn btn-ghost" id="empty-reorder-btn" hidden>Reorder last pack</button>
       </div>
 
+      <div class="upsell-box" id="upsell-box" hidden>
+        <p class="upsell-title">Complete your pack (1-tap add)</p>
+        <div class="upsell-list" id="upsell-list"></div>
+      </div>
+
+      <div class="discount-nudge" id="discount-nudge" hidden></div>
+
       <form class="checkout-form" id="checkout-form" novalidate>
-        <div class="field">
-          <span style="font-weight:600;font-size:.92rem;color:var(--smoke-300)">Pickup or delivery?</span>
+        <fieldset class="checkout-group">
+          <legend>Pickup or delivery?</legend>
           <div class="fulfil">
-            <div class="choice"><input type="radio" name="fulfil" id="fulfil-delivery" value="Delivery" checked /><label for="fulfil-delivery"><span class="c-title">🛵 Delivery</span><span class="c-sub">Fee confirmed on chat</span></label></div>
-            <div class="choice"><input type="radio" name="fulfil" id="fulfil-pickup" value="Pickup" /><label for="fulfil-pickup"><span class="c-title">🏃 Pickup</span><span class="c-sub">Free</span></label></div>
+            <div class="choice"><input type="radio" name="fulfil" id="fulfil-delivery" value="Delivery" checked /><label for="fulfil-delivery"><span class="c-title">🛵 Delivery</span><span class="c-sub">From ₦1,500 est.</span></label></div>
+            <div class="choice"><input type="radio" name="fulfil" id="fulfil-pickup" value="Pickup" /><label for="fulfil-pickup"><span class="c-title">🏃 Pickup</span><span class="c-sub">Free (₦0) · ~20–25m</span></label></div>
           </div>
+        </fieldset>
+
+        <div class="pickup-hub-box" id="pickup-hub-box" hidden>
+          <strong id="pickup-hub-area">Lagos Mainland Pickup Hub</strong>
+          <p id="pickup-hub-note">Exact pickup street &amp; Google Maps pin sent immediately when we confirm your order on WhatsApp.</p>
         </div>
+
+        <div class="field" id="zone-field">
+          <label for="cust-zone">Delivery area (upfront fee &amp; ETA)</label>
+          <select id="cust-zone"></select>
+        </div>
+
+        <fieldset class="checkout-group">
+          <legend>When do you want it?</legend>
+          <div class="fulfil">
+            <div class="choice"><input type="radio" name="timing" id="timing-asap" value="ASAP" checked /><label for="timing-asap"><span class="c-title">⚡ ASAP</span><span class="c-sub" id="asap-eta-sub">~35–50 mins</span></label></div>
+            <div class="choice"><input type="radio" name="timing" id="timing-later" value="Scheduled" /><label for="timing-later"><span class="c-title">📅 Schedule</span><span class="c-sub">Later / Party</span></label></div>
+          </div>
+        </fieldset>
+
+        <div class="field" id="schedule-field" hidden>
+          <label for="cust-schedule">Preferred date &amp; time</label>
+          <input id="cust-schedule" maxlength="100" placeholder="e.g. Today 6:30pm or Saturday 2pm" />
+        </div>
+
         <div class="field">
           <label for="cust-name">Your name</label>
-          <input id="cust-name" autocomplete="name" placeholder="e.g. Tolu" required />
+          <input id="cust-name" autocomplete="name" maxlength="80" placeholder="e.g. Tolu" required />
         </div>
         <div class="field">
           <label for="cust-phone">Phone number</label>
-          <input id="cust-phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="e.g. +2349078155591" required />
+          <input id="cust-phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="25" placeholder="e.g. 0803 123 4567" required />
+        </div>
+        <div class="field">
+          <label for="cust-alt-phone">Recipient / alternate phone (optional)</label>
+          <input id="cust-alt-phone" type="tel" inputmode="tel" maxlength="25" placeholder="Backup SIM or gift recipient" />
         </div>
         <div class="field" id="address-field">
-          <label for="cust-address">Delivery address</label>
-          <textarea id="cust-address" autocomplete="street-address" placeholder="House no., street, area, landmark"></textarea>
+          <label for="cust-address">Delivery address, landmark &amp; gate code</label>
+          <textarea id="cust-address" autocomplete="street-address" maxlength="280" placeholder="House no., street, estate/landmark &amp; gate code (if any)"></textarea>
         </div>
+
+        <fieldset class="checkout-group">
+          <legend>How will you pay? <span class="legend-sub">(after WhatsApp confirmation)</span></legend>
+          <div class="pay-row">
+            <div class="choice"><input type="radio" name="pay" id="pay-transfer" value="Bank transfer" checked /><label for="pay-transfer"><span class="c-title">🏦 Transfer</span></label></div>
+            <div class="choice"><input type="radio" name="pay" id="pay-pos" value="POS (pickup)" /><label for="pay-pos"><span class="c-title">💳 POS</span></label></div>
+            <div class="choice"><input type="radio" name="pay" id="pay-cash" value="Cash" /><label for="pay-cash"><span class="c-title">💵 Cash</span></label></div>
+          </div>
+          <p class="pay-policy-note" id="pay-policy-note">Delivery orders are prepaid by Bank transfer after WhatsApp confirmation. Kitchen starts frying once transfer alert is confirmed.</p>
+        </fieldset>
       </form>
+
+      <div class="fee-breakdown" id="fee-breakdown" hidden>
+        <div class="fee-row"><span>Food subtotal</span><span id="drawer-subtotal">₦0</span></div>
+        <div class="fee-row"><span id="drawer-delivery-label">Est. delivery</span><span id="drawer-delivery">₦0</span></div>
+        <div class="fee-row" id="fee-discount-row" hidden><span>Delivery discount (₦15k+ food)</span><span id="drawer-discount">−₦500</span></div>
+        <div class="fee-row" id="drawer-eta-row"><span>Estimated timing</span><span id="drawer-eta">~35–50 mins</span></div>
+      </div>
+
+      <div class="drawer-trust" aria-label="Kitchen guarantees">
+        <span>🧼 Boiled tender</span>
+        <span>🔒 Tamper-sealed · ₦0 pack fee</span>
+        <span>✅ 30-min fix/refund</span>
+      </div>
 
       <div class="wa-preview" id="wa-preview" hidden>
         <strong>Ready to send to GIZ ON D GO (+2349078155591):</strong>
+        <p class="wa-preview-hint" id="wa-preview-hint" hidden></p>
         <pre id="wa-preview-text"></pre>
         <div class="wa-preview-actions">
           <a class="btn btn-whatsapp" id="wa-direct-link" target="_blank" rel="noopener">Open WhatsApp</a>
           <button type="button" class="btn btn-ghost" id="wa-copy-btn">Copy order text</button>
         </div>
       </div>
+
+      <p class="drawer-note">No card needed here. Orders go to WhatsApp +2349078155591 — pay only to our verified GIZ ON D GO business account after we confirm.</p>
     </div>
+
     <div class="drawer-foot">
-      <div class="drawer-total"><span>Subtotal</span><strong id="drawer-total">₦0</strong></div>
+      <div class="drawer-total"><span id="drawer-total-label">Estimated total</span><strong id="drawer-total">₦0</strong></div>
       <p class="form-error" id="form-error" role="alert"></p>
-      <button class="btn btn-whatsapp" id="send-whatsapp-btn" disabled>
+      <button type="submit" form="checkout-form" class="btn btn-whatsapp" id="send-whatsapp-btn" disabled>
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.2Z"/></svg>
         Send order on WhatsApp
       </button>
-      <p class="drawer-note">Orders go to WhatsApp +2349078155591. We'll confirm your total &amp; delivery fee on chat.</p>
     </div>
   </aside>
 
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-  <script src="app.js"></script>
+  <div class="toast" id="toast" role="status" aria-live="polite" inert></div>
 </body>
 </html>
